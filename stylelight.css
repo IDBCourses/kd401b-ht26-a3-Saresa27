@@ -7,7 +7,7 @@
   --neutral-600: hsl(20 64% 34%);
   --accent-500: hsl(53 50% 42%);
   --accent-700: hsl(53 50% 22%);
-  --color-bg: hsl(53, 50%, 72%);
+  --color-bg: hsl(53, 40%, 80%);
 }
 
 h1 {
@@ -27,23 +27,11 @@ h4 {
 body {
   background-color: var(--color-bg);
 }
+
 a {
   color: var(--neutral-600);
 }
 
 p {
   color: var(--primary-600);
-}
-
-.button {
-  background-color: rgb(61, 51, 123);
-  color: thistle;
-  border: none;
-  border-radius: 10px;
-  padding: 15px;
-  min-height: 30px;
-  min-width: 120px;
-}
-.button:hover {
-  background-color: darkolivegreen;
 }

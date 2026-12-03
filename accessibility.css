@@ -1,0 +1,44 @@
+:root {
+  --font-family: "Roboto", sans-serif;
+  --size-head: 2rem;
+  --size-body: 1.25rem;
+  --leading-body: 1.8;
+  --tracking-body: 0.02em;
+  --measure: 55ch;
+  --font-weight: 450;
+  --font-stretch: 110%;
+  --font-variation-settings: "opsz" 14, "GRAD" 50;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-family);
+  font-size: var(--size-head);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  font-weight: 450;
+  font-stretch: 110%;
+  font-variation-settings:
+    "opsz" 14,
+    "GRAD" 50;
+}
+
+h4 {
+  font-size: 1.75rem;
+}
+body {
+  font-family: var(--font-family);
+  font-size: var(--size-body);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  font-weight: 450;
+  font-stretch: 110%;
+  font-variation-settings:
+    "opsz" 14,
+    "GRAD" 50;
+}
+
+p {
+  max-width: var(--measure);
+}
