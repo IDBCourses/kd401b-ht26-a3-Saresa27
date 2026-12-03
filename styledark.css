@@ -1,36 +1,11 @@
 :root {
-  --primary-100: hsl(351 50% 78%);
-  --primary-200: hsl(351 50% 69%);
-  --secondary-100: hsl(188 51% 60%);
-  --secondary-200: hsl(188 51% 50%);
-  --neutral-200: hsl(20 68% 74%);
-  --neutral-300: hsl(20 63% 64%);
-  --accent-200: hsl(53 50% 72%);
-  --accent-300: hsl(53 50% 62%);
-  --color-bg: hsl(53, 50%, 12%);
-}
-
-h1 {
-  color: var(--primary-100);
-}
-
-h2 {
-  color: var(--secondary-100);
-}
-
-h3 {
-  color: var(--secondary-100);
-}
-h4 {
-  color: var(--accent-200);
-}
-body {
-  background-color: var(--color-bg);
-}
-a {
-  color: var(--primary-200);
-}
-
-p {
-  color: var(--neutral-200);
+  --text-color: hsl(20, 71%, 78%);
+  --heading-color: hsl(188 52% 50%);
+  --heading-color2: hsl(53 50% 72%);
+  --accent-color: hsl(71, 50%, 72%);
+  --accent-hover: hsl(53 50% 52%);
+  --text-muted: hsl(20 63% 64%);
+  --bg: hsl(53, 50%, 12%);
+  --link: hsl(351 50% 68%);
+  --link-hover: hsl(351 50% 48%);
 }

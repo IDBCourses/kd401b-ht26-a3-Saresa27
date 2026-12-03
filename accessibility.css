@@ -1,44 +1,26 @@
 :root {
-  --font-family: "Roboto", sans-serif;
-  --size-head: 2rem;
-  --size-body: 1.25rem;
-  --leading-body: 1.8;
-  --tracking-body: 0.02em;
-  --measure: 55ch;
-  --font-weight: 450;
-  --font-stretch: 110%;
+  --font-heading: "Roboto", sans-serif;
+  --font-body: "Roboto", sans-serif;
+  --font-stretch: 100%;
   --font-variation-settings: "opsz" 14, "GRAD" 50;
-}
-
-h1,
-h2,
-h3 {
-  font-family: var(--font-family);
-  font-size: var(--size-head);
-  line-height: var(--leading-body);
-  letter-spacing: var(--tracking-body);
-  font-weight: 450;
-  font-stretch: 110%;
-  font-variation-settings:
-    "opsz" 14,
-    "GRAD" 50;
-}
-
-h4 {
-  font-size: 1.75rem;
-}
-body {
-  font-family: var(--font-family);
-  font-size: var(--size-body);
-  line-height: var(--leading-body);
-  letter-spacing: var(--tracking-body);
-  font-weight: 450;
-  font-stretch: 110%;
-  font-variation-settings:
-    "opsz" 14,
-    "GRAD" 50;
-}
-
-p {
-  max-width: var(--measure);
+  --weight-heading: 500;
+  --weight-h4: 500;
+  --weight-body: 400;
+  --size-h1: 3.25rem;
+  --line-h1: 4rem;
+  --size-h2: 2.5rem;
+  --line-h2: 3.25rem;
+  --size-h3: 2.5rem;
+  --line-h3: 3.25rem;
+  --size-h4: 1.75rem;
+  --line-h4: 2.125rem;
+  --size-body: 1.32rem;
+  --line-body: 1.875rem;
+  --size-caption: 1.0625rem;
+  --line-caption: 1.625rem;
+  --spacing-h1: 0;
+  --spacing-h2: 0;
+  --spacing-text: 0.1em;
+  --space: 1rem;
+  --max-width: 50rem;
 }
