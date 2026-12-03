@@ -1,0 +1,25 @@
+:root {
+  --font-heading: "Aboreto", system-ui;
+  --font-body: "Gotu", sans-serif;
+  --style: normal;
+  --weight-heading: 600;
+  --weight-h4: 500;
+  --weight-body: 400;
+  --size-h1: 3rem;
+  --line-h1: 3.5rem;
+  --size-h2: 2.25rem;
+  --line-h2: 2.75rem;
+  --size-h3: 1.625rem;
+  --line-h3: 2.125rem;
+  --size-h4: 1.25rem;
+  --line-h4: 1.75rem;
+  --size-body: 1.125rem;
+  --line-body: 1.875rem;
+  --size-caption: 0.9375rem;
+  --line-caption: 1.375rem;
+  --spacing-h1: -0.01em;
+  --spacing-h2: -0.005em;
+  --spacing-text: 0;
+  --space: 1rem;
+  --max-width: 50;
+}

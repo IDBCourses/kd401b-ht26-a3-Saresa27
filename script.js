@@ -1,6 +1,6 @@
 const link = document.querySelector("#palette");
 const button = document.querySelector("#theme");
-const typeLink = document.querySelector("#type-css");
+const typeLink = document.querySelector("#type");
 const typeButton = document.querySelector("#accessibility");
 
 button.addEventListener("click", function () {
@@ -15,7 +15,7 @@ button.addEventListener("click", function () {
 
 typeButton.addEventListener("click", function () {
   const read = typeLink.getAttribute("href") === "accessibility.css";
-  typeLink.setAttribute("href", read ? "style.css" : "accessibility.css");
+  typeLink.setAttribute("href", read ? "type.css" : "accessibility.css");
   if (read) {
     typeButton.textContent = "Accessibility off";
   } else {
